@@ -26,11 +26,16 @@ export default function BioPage() {
           subline="Owner of Mary Leeds Insurance, licensed in Colorado, Arizona, and Texas."
         >
           <div className="mx-auto w-full max-w-xs sm:max-w-sm lg:mr-0">
+            {/* Square source in the 3:4 arch frame fills the height (no top or
+                bottom crop) and, inside the 6px border, trims ~12.8% per side
+                (x≈131–893 of 1024). The arch's inner semicircle (center
+                ~(512,381), r≈381 in source px) clears her hair and chin; fixed
+                frame ratio, so the crop doesn't change with width. */}
             <BioPhoto
-              src="/images/mary-cowgirl-portrait.jpg"
-              alt="Mary Leeds smiling outdoors in a black tank top printed with the word COWGIRL, with a sunny event lawn behind her"
-              width={1932}
-              height={2576}
+              src="/images/mary-headshot-park.jpg"
+              alt="Mary Leeds, owner of Mary Leeds Insurance"
+              width={1024}
+              height={1024}
               sizes="(min-width: 640px) 24rem, 20rem"
               shape="arch"
               priority
