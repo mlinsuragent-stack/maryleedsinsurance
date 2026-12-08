@@ -10,12 +10,12 @@ export function About() {
       <Container className="py-16 sm:py-24">
         <FadeInSection className="flex flex-col gap-10 lg:flex-row lg:items-center">
           <div className="w-full max-w-xs shrink-0 sm:max-w-sm">
-            {/* Square crop anchored to the top keeps all three faces in frame. */}
+            {/* Square crop anchored to the top keeps the horse's ears and Mary's face in frame. */}
             <Image
-              src="/images/mary-daughter-corgi-bw.jpg"
-              alt="Black-and-white studio portrait of Mary Leeds standing behind her daughter, who is holding a smiling fluffy corgi"
-              width={1696}
-              height={2545}
+              src="/images/mary-horse-buckskin.jpg"
+              alt="Mary Leeds in a USA cap taking a selfie beside her buckskin quarter horse under a blue sky"
+              width={1932}
+              height={2576}
               sizes="(min-width: 640px) 24rem, 20rem"
               className="aspect-square w-full rounded-lg object-cover object-top shadow-sm"
             />
