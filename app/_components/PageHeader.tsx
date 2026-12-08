@@ -12,11 +12,15 @@ import { Container } from "./Container";
  * header becomes two columns from lg and stacks below the text on mobile.
  * `accentRule` adds the saddle rule bar under the h1. `align="center"`
  * centers the text block (and the rule); meant for headers without an aside.
+ * `body` is optional extra content (e.g. paragraphs) rendered under the subline.
+ * With `body` and an aside, the columns top-align at lg (the text column is
+ * far taller than the aside, so centering would float the aside mid-text).
  */
 export function PageHeader({
   eyebrow,
   title,
   subline,
+  body,
   children,
   accentRule = false,
   align = "start",
@@ -24,6 +28,7 @@ export function PageHeader({
   eyebrow?: string;
   title: string;
   subline: ReactNode;
+  body?: ReactNode;
   children?: ReactNode;
   accentRule?: boolean;
   align?: "start" | "center";
@@ -35,7 +40,9 @@ export function PageHeader({
     >
       <Container
         className={`py-12 sm:py-16 lg:py-20 ${
-          children ? "grid items-center gap-10 lg:grid-cols-2 lg:gap-16" : ""
+          children
+            ? `grid gap-10 lg:grid-cols-2 lg:gap-16 ${body ? "lg:items-start" : "items-center"}`
+            : ""
         }`}
       >
         <div
@@ -58,6 +65,7 @@ export function PageHeader({
           <p className="mt-4 text-lg leading-relaxed text-gray-700 sm:text-xl">
             {subline}
           </p>
+          {body}
         </div>
         {children}
       </Container>

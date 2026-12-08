@@ -3,9 +3,10 @@ import { ContactFooter } from "../_components/ContactFooter";
 import { Header } from "../_components/Header";
 import { PageHeader } from "../_components/PageHeader";
 import { BioPhoto } from "./_components/BioPhoto";
+import { IntroBody } from "./_components/IntroBody";
 import { LicensedCta } from "./_components/LicensedCta";
 import { PersonalSection } from "./_components/PersonalSection";
-import { ProfessionalSection } from "./_components/ProfessionalSection";
+import { StatBand } from "./_components/StatBand";
 
 export const metadata: Metadata = {
   title: "About Mary Leeds | Mary Leeds Insurance",
@@ -18,14 +19,13 @@ export default function BioPage() {
     <div className="flex flex-1 flex-col">
       <Header />
       <main id="main-content" className="flex-1">
-        {/* Subline is the metadata description, trimmed of the parts the
-            eyebrow and title already say. */}
         <PageHeader
           eyebrow="Colorado native · Lifelong cowgirl"
           title="Meet Mary Leeds"
-          subline="Owner of Mary Leeds Insurance, licensed in Colorado, Arizona, and Texas."
+          subline="Insurance expertise. Personal service. Your advocate — Mary works for you, not the insurance company."
+          body={<IntroBody />}
         >
-          <div className="mx-auto w-full max-w-xs sm:max-w-sm lg:mr-0">
+          <div className="mx-auto w-full max-w-xs sm:max-w-sm lg:sticky lg:top-28 lg:mr-0">
             {/* Square source in the 3:4 arch frame fills the height (no top or
                 bottom crop) and, inside the 6px border, trims ~12.8% per side
                 (x≈131–893 of 1024). The arch's inner semicircle (center
@@ -42,7 +42,7 @@ export default function BioPage() {
             />
           </div>
         </PageHeader>
-        <ProfessionalSection />
+        <StatBand />
         <PersonalSection />
         <LicensedCta />
       </main>
