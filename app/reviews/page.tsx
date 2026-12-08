@@ -14,9 +14,8 @@ export const metadata: Metadata = {
     "Share your experience with Mary Leeds Insurance on Google, or leave a review directly on this site.",
 };
 
-// TODO: replace with Mary's real Google Business Profile review link
 const googleReviewUrl =
-  "https://g.page/r/PLACEHOLDER-REPLACE-WITH-REAL-GOOGLE-REVIEW-LINK/review";
+  "https://www.google.com/search?q=mary+leeds+insurance#lrd=0x259d0704b71b1a2f:0x95a41a0bf924c77e,3";
 
 export default function ReviewsPage() {
   return (
