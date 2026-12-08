@@ -1,9 +1,8 @@
 export type InsuranceType =
   | ""
   | "Life Insurance"
-  | "Small Business Insurance"
-  | "Property & Casualty"
-  | "Commercial Insurance";
+  | "Personal"
+  | "Commercial & Small Business";
 
 export type FormValues = {
   name: string;
@@ -19,9 +18,8 @@ export type FormErrors = Partial<Record<FieldName, string>>;
 
 export const insuranceOptions: InsuranceType[] = [
   "Life Insurance",
-  "Small Business Insurance",
-  "Property & Casualty",
-  "Commercial Insurance",
+  "Personal",
+  "Commercial & Small Business",
 ];
 
 export const initialValues: FormValues = {

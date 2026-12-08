@@ -10,7 +10,7 @@ import { ContactSidebar } from "./_components/ContactSidebar";
 export const metadata: Metadata = {
   title: "Contact | Mary Leeds Insurance",
   description:
-    "Get in touch with Mary Leeds Insurance to talk about life, small business, property and casualty, or commercial coverage.",
+    "Get in touch with Mary Leeds Insurance to talk about life, personal, or commercial and small business coverage.",
 };
 
 export default function ContactPage() {
